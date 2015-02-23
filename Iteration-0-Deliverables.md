@@ -8,3 +8,4 @@ Short entry interview: https://www.youtube.com/watch?v=j_LrgjUs1oA
 
 public github repo: https://github.com/swchoi727/LEP/
 
+cucumber specs: https://docs.google.com/document/d/1-d3ybFkpSSm9VsD54Fls5iGpaUe2SYMLSp3rth8H2BE/
